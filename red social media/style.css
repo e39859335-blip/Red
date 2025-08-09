@@ -1,0 +1,48 @@
+/* Custom CSS for RED Social Media */
+
+/* Define CSS variables for a consistent color palette */
+:root {
+    --color-primary: #A31621;   /* RED's primary color */
+    --color-secondary: #E5E5E5; /* Light gray for backgrounds */
+    --color-text: #2D2D2D;      /* Dark gray for text */
+}
+
+/* Apply custom fonts */
+.font-playfair {
+    font-family: 'Playfair Display', serif;
+}
+
+.font-lato {
+    font-family: 'Lato', sans-serif;
+}
+
+/* Custom styles for animations */
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOutToRight {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+.chat-modal-enter {
+    animation: slideInFromRight 0.3s forwards;
+}
+
+.chat-modal-exit {
+    animation: slideOutToRight 0.3s forwards;
+}
